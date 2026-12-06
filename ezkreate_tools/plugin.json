@@ -1,0 +1,8 @@
+{
+  "id": "ezkreate-tools",
+  "version": "0.1.3-alpha",
+  "name": "EzKreate Tools",
+  "maintianer":"SeniorSoup, Broken2BitsSoftware" ,
+  "tagline": "Procedural modelling tools for Luduvo Studio",
+  "studio_version_min": 51
+}
